@@ -33,7 +33,7 @@ Longer write-ups for many entries, with checked prices and screenshots, live at 
 
 - [DashSuey](https://dashsuey.com/?utm_source=awesome-dashboards&utm_medium=referral&utm_campaign=awesome-dashboards-list&utm_content=readme-list-entry) - Personal dashboard with widgets you drag, resize and save to your own board.
 - [Dashly](https://dashly.live/) - Hosted dashboard with bookmarks, weather, world clocks and to-do lists.
-- [Family Dashboard](https://familylife.space/apps/dashboard-space/) - Household command center web app showing shared schedules, lists and updates in real time.
+- [Family Dashboard](https://familylife.space/) - Household command center web app showing shared schedules, lists and updates in real time.
 - [FamilyDash](https://familydash.app/) - Hosted family dashboard with chore tracking, allowance, a shared calendar and grocery lists.
 - [Single Dashboard](https://singledashboard.com/) - Hosted command center dashboard sized for multi-monitor desktops, wall screens and TVs.
 
