@@ -62,6 +62,7 @@ Longer write-ups for many entries, with checked prices and screenshots, live at 
 - [PresentBoard](https://chromewebstore.google.com/detail/presentboard-custom-new-t/eocahbefmnojcbnggklkhfolcekoobkd) - New tab extension with live widgets for calendar, stocks, weather and Google Photos.
 - [PurposeTab](https://purposetab.com/) - New tab extension that tracks daily goals, habits, journaling and a vision board.
 - [Renewed Tab](https://renewedtab.com/) - Open source new tab extension with a resizable widget grid and rotating backgrounds.
+- [Stackboard](https://getstackboard.com/) - Open source new tab extension that turns Chrome bookmarks into a board, with no account.
 - [Start Page HQ](https://startpagehq.com/) - New tab extension spanning feeds, tasks, dev tools and AI.
 - [Tab Widgets](https://tabwidgets.com/) - New tab extension covering tasks, markets, AI chat and smart home control.
 
