@@ -147,6 +147,7 @@ Longer write-ups for many entries, with checked prices and screenshots, live at 
 - [Prometheus](https://prometheus.io/) - Metrics database and alerting engine with a built-in expression browser, usually paired with Grafana for dashboards.
 - [PRTG Network Monitor](https://www.paessler.com/prtg) - Network monitoring dashboard covering bandwidth, uptime and infrastructure health, licensed by sensor count.
 - [SigNoz](https://signoz.io/) - Open source Datadog alternative unifying traces, logs, metrics and dashboards on OpenTelemetry data.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website monitoring dashboard for uptime, response times, domain expiry, and public status pages.
 - [Uptime Kuma](https://uptime.kuma.pet/) - Self-hosted status dashboard with uptime checks, a live demo and one-line Docker deployment.
 - [Zabbix](https://www.zabbix.com/) - Enterprise infrastructure monitoring platform with built-in dashboards, triggers and automatic device discovery.
 
