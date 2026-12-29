@@ -35,7 +35,7 @@ Longer write-ups for many entries, with checked prices and screenshots, live at 
 - [Dashly](https://dashly.live/) - Hosted dashboard with bookmarks, weather, world clocks and to-do lists.
 - [Family Dashboard](https://familylife.space/) - Household command center web app showing shared schedules, lists and updates in real time.
 - [FamilyDash](https://familydash.app/) - Hosted family dashboard with chore tracking, allowance, a shared calendar and grocery lists.
-- [Nexus Watch](https://nexus-watch.cloudroom.page/) - Free ad-free dashboard pairing live global news, AI feeds, crypto rates and world clocks.
+- [Nexus Watch](https://nexus-watch.net/) - Free ad-free dashboard pairing live global news, AI feeds, crypto rates and world clocks.
 - [Single Dashboard](https://singledashboard.com/) - Hosted command center dashboard sized for multi-monitor desktops, wall screens and TVs.
 
 ## Start pages
