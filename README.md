@@ -187,6 +187,7 @@ Longer write-ups for many entries, with checked prices and screenshots, live at 
 - [CoreUI](https://coreui.io/) - Admin template and component library available for Bootstrap, React, Vue and Angular.
 - [Materio](https://themeselection.com/item/materio-free-mui-nextjs-admin-template/) - MUI and Vuetify admin dashboard template for Next.js, React and Vue projects.
 - [Metronic](https://keenthemes.com/metronic/) - Paid dashboard template built with Tailwind CSS and Bootstrap, sold for many years.
+- [Panelo Lite](https://github.com/powerphp-net/panelo-lite) - Free Tailwind CSS v4 admin template with 12 HTML pages and dark mode.
 - [shadcn-admin](https://github.com/satnaing/shadcn-admin) - React admin dashboard built with shadcn/ui components and Vite.
 - [Sneat](https://themeselection.com/item/sneat-bootstrap-html-admin-template/) - Bootstrap admin dashboard template with matching React and Vue versions available.
 - [Tabler](https://tabler.io/) - Bootstrap-based dashboard UI kit with a large set of ready-made pages.
